@@ -1,0 +1,29 @@
+# Master rad: Primena modela vremenskih serija za analizu i predviđanje broja turističkih noćenja
+# Autor: Nevena Miloradović
+
+# Osnovne biblioteke
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Statistička analiza
+statsmodels>=0.14.0
+scipy>=1.10.0
+
+# Vremenske serije
+pmdarima>=2.0.0
+prophet>=1.1.0
+
+# Mašinsko učenje
+xgboost>=2.0.0
+scikit-learn>=1.3.0
+optuna>=3.0.0
+
+# Eurostat API
+eurostat>=1.1.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
